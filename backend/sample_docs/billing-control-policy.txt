@@ -1,0 +1,10 @@
+REVENUEGUARD INTERNAL BILLING CONTROL POLICY
+Owner: Finance Operations
+Effective: 1 January 2026
+
+1. Rate cards must match the signed contract and all effective amendments.
+2. Escalations are applied on the effective date, not on the next renewal conversation.
+3. Discount ceilings in the contract are hard stops in the billing system.
+4. Usage from ERP must be reconciled to invoices before period close.
+5. Any variance greater than USD 5,000 requires investigation and human approval
+   before an adjustment is posted.

@@ -1,0 +1,9 @@
+AMENDMENT 01 TO MASTER SERVICES AGREEMENT CNT-2026-0012
+Customer: Acme Corp
+Amendment Date: 15 June 2026
+
+The parties confirm that the five percent (5%) annual escalation in Section 3 remains
+in full force. Billing operations must update the rate card from USD 1,000,000 to
+USD 1,050,000 effective 1 July 2026.
+
+No other commercial terms are changed by this Amendment.

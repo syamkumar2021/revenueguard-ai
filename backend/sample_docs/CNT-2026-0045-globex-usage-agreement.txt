@@ -1,0 +1,17 @@
+ENTERPRISE SUPPLY AND USAGE AGREEMENT
+Contract Number: CNT-2026-0045
+Customer: Globex Industries
+Effective Date: 1 January 2026
+
+1. UNIT PRICE
+Each delivered unit shall be billed at USD 10.00.
+
+2. MEASUREMENT
+Usage recorded in the ERP is the system of record for delivered quantity.
+
+3. BILLING RULE
+All delivered units in a calendar quarter must be invoiced in that quarter.
+Partial billing of delivered quantity is not permitted without a written credit memo.
+
+Example: 10,000 units delivered in Q1 2026 creates an expected invoice of USD 100,000.
+If only 8,000 units are invoiced, 2,000 units remain unbilled leakage.

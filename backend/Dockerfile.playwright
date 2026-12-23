@@ -1,0 +1,16 @@
+# Official Playwright Python image already contains Chromium.
+# First docker pull is slow. Later runs reuse the local image.
+FROM mcr.microsoft.com/playwright/python:v1.49.1-noble
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+
+COPY requirements-evidence.txt .
+RUN pip install --no-cache-dir -r requirements-evidence.txt
+
+EXPOSE 8090
+
+CMD ["python", "workers/evidence_server.py"]

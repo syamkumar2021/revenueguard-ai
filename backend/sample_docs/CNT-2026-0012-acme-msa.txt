@@ -1,0 +1,32 @@
+MASTER SERVICES AGREEMENT
+Contract Number: CNT-2026-0012
+Customer: Acme Corp
+Effective Date: 1 July 2025
+Term: Three (3) years ending 30 June 2028
+
+1. SERVICES
+Provider shall supply the Enterprise Control Platform as a subscription service.
+
+2. FEES
+The Base Annual Subscription Fee is One Million United States Dollars (USD 1,000,000),
+invoiced annually in advance.
+
+3. PRICE ESCALATION
+The annual subscription fee shall increase by five percent (5%) beginning 1 July 2026
+and on each anniversary thereafter during the Term. The escalated fee for the period
+1 July 2026 through 30 June 2027 is therefore USD 1,050,000.
+
+4. DISCOUNTS
+No discount greater than zero percent (0%) is authorized unless documented in a
+signed amendment. Temporary promotional discounts expire automatically.
+
+5. USAGE
+If usage-based add-ons are consumed, they shall be billed in the same period they
+are delivered. Unbilled usage is a billing defect, not a waiver.
+
+6. INVOICING
+Invoices must apply the then-current contracted rate, including any escalation then
+in effect. Billing configuration must be updated on the escalation effective date.
+
+7. GOVERNING COMMERCIAL INTENT
+Failure by the billing system to apply an escalation does not amend this Agreement.

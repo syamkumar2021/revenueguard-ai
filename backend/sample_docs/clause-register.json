@@ -1,0 +1,12 @@
+{
+  "contracts": [
+    {
+      "contract_number": "CNT-2026-0012",
+      "customer": "Acme Corp",
+      "clauses": [
+        {"type": "base_price", "value": "1000000", "effective_from": "2025-07-01"},
+        {"type": "escalation", "value": "5", "effective_from": "2026-07-01"}
+      ]
+    }
+  ]
+}

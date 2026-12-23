@@ -1,0 +1,163 @@
+{
+  "customers": [
+    { "name": "Acme Corp", "industry": "Technology", "status": "active" },
+    { "name": "Globex Industries", "industry": "Manufacturing", "status": "active" },
+    { "name": "Initech Solutions", "industry": "Software", "status": "active" }
+  ],
+  "contracts": [
+    {
+      "customer_name": "Acme Corp",
+      "contract_number": "CNT-2026-0012",
+      "start_date": "2025-07-01",
+      "end_date": "2028-06-30",
+      "base_amount": "1000000.00",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "customer_name": "Globex Industries",
+      "contract_number": "CNT-2026-0045",
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "base_amount": "100000.00",
+      "currency": "USD",
+      "status": "active"
+    },
+    {
+      "customer_name": "Initech Solutions",
+      "contract_number": "CNT-2026-0078",
+      "start_date": "2026-02-01",
+      "end_date": "2027-01-31",
+      "base_amount": "100000.00",
+      "currency": "USD",
+      "status": "active"
+    }
+  ],
+  "clauses": [
+    {
+      "contract_number": "CNT-2026-0012",
+      "clause_type": "base_price",
+      "value": "1000000",
+      "effective_from": "2025-07-01",
+      "description": "Base annual subscription",
+      "raw_text": "The Base Annual Subscription Fee is USD 1,000,000."
+    },
+    {
+      "contract_number": "CNT-2026-0012",
+      "clause_type": "escalation",
+      "value": "5",
+      "effective_from": "2026-07-01",
+      "description": "5% annual escalation",
+      "raw_text": "The annual subscription fee shall increase by five percent (5%) beginning 1 July 2026. Escalated fee is USD 1,050,000."
+    },
+    {
+      "contract_number": "CNT-2026-0045",
+      "clause_type": "base_price",
+      "value": "10",
+      "effective_from": "2026-01-01",
+      "description": "Unit price USD 10",
+      "raw_text": "Each delivered unit shall be billed at USD 10.00."
+    },
+    {
+      "contract_number": "CNT-2026-0045",
+      "clause_type": "billing_rule",
+      "value": "bill_all_delivered_units",
+      "effective_from": "2026-01-01",
+      "description": "Bill all delivered units",
+      "raw_text": "All delivered units in a calendar quarter must be invoiced in that quarter."
+    },
+    {
+      "contract_number": "CNT-2026-0078",
+      "clause_type": "discount",
+      "value": "10",
+      "effective_from": "2026-02-01",
+      "description": "Authorized discount 10%",
+      "raw_text": "Customer is entitled to a maximum discount of ten percent (10%)."
+    }
+  ],
+  "usage": [
+    {
+      "contract_number": "CNT-2026-0045",
+      "quantity": "10000",
+      "unit": "units",
+      "recorded_at": "2026-03-31T00:00:00+00:00",
+      "source": "erp"
+    }
+  ],
+  "invoices": [
+    {
+      "contract_number": "CNT-2026-0012",
+      "invoice_number": "INV-2026-ACME-001",
+      "invoice_date": "2026-07-01",
+      "total_amount": "1000000.00",
+      "status": "issued",
+      "lines": [
+        {
+          "description": "Annual subscription billed at old rate",
+          "quantity": "1",
+          "unit_price": "1000000.00",
+          "line_amount": "1000000.00"
+        }
+      ]
+    },
+    {
+      "contract_number": "CNT-2026-0045",
+      "invoice_number": "INV-2026-GLOBEX-Q1",
+      "invoice_date": "2026-03-31",
+      "total_amount": "80000.00",
+      "status": "issued",
+      "lines": [
+        {
+          "description": "8000 of 10000 delivered units billed",
+          "quantity": "8000",
+          "unit_price": "10.00",
+          "line_amount": "80000.00"
+        }
+      ]
+    },
+    {
+      "contract_number": "CNT-2026-0078",
+      "invoice_number": "INV-2026-INITECH-001",
+      "invoice_date": "2026-02-01",
+      "total_amount": "80000.00",
+      "status": "issued",
+      "lines": [
+        {
+          "description": "Subscription with unauthorized 20% discount",
+          "quantity": "1",
+          "unit_price": "80000.00",
+          "line_amount": "80000.00"
+        }
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "contract_number": "CNT-2026-0012",
+      "period_start": "2026-07-01",
+      "period_end": "2027-06-30",
+      "expected_amount": "1050000.00",
+      "actual_amount": "1000000.00",
+      "source": "invoice",
+      "notes": "Escalation not applied. Expected 1,050,000 vs billed 1,000,000."
+    },
+    {
+      "contract_number": "CNT-2026-0045",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "expected_amount": "100000.00",
+      "actual_amount": "80000.00",
+      "source": "invoice",
+      "notes": "2000 delivered units unbilled."
+    },
+    {
+      "contract_number": "CNT-2026-0078",
+      "period_start": "2026-02-01",
+      "period_end": "2026-02-28",
+      "expected_amount": "90000.00",
+      "actual_amount": "80000.00",
+      "source": "invoice",
+      "notes": "Unauthorized extra discount. Authorized 10%, billed 20%."
+    }
+  ]
+}

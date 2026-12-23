@@ -1,0 +1,4 @@
+contract_number,customer,period,units_delivered,units_billed,unit_price,expected_amount,actual_amount,notes
+CNT-2026-0012,Acme Corp,2026-07 to 2027-06,1,1,1050000,1050000,1000000,Escalation not applied
+CNT-2026-0045,Globex Industries,2026-Q1,10000,8000,10,100000,80000,2000 units unbilled
+CNT-2026-0078,Initech Solutions,2026-02,1,1,90000,90000,80000,Unauthorized extra discount
